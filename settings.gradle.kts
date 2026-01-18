@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "AsyncTaskImageGallery"
+rootProject.name = "L06Async"
 include(":app")
  
